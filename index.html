@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Folha de Pagamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="calculator-panel">
+        <h2>Simulador de Folha</h2>
+        <span class="subtitle">Cálculo de Salário Líquido 2025</span>
+        
+        <label for="salarioBruto">Rendimento Bruto</label>
+        <div class="input-group">
+            <span>R$</span>
+            <input type="text" id="salarioBruto" placeholder="0,00" autocomplete="off">
+        </div>
+        
+        <button id="btnCalcular" onclick="calcular()">PROCESSAR CÁLCULO</button>
+
+        <div id="msgErro" class="erro-msg"></div>
+
+        <div id="areaResultado" class="ticket">
+            <div class="ticket-header">Pagamento</div>
+            <div class="ticket-row">
+                <span>(+) Salário Bruto</span>
+                <span id="resBruto">R$ 0,00</span>
+            </div>
+            <div class="ticket-row" style="color: #c0392b;">
+                <span>(-) INSS</span>
+                <span id="resINSS">R$ 0,00</span>
+            </div>
+            <div class="ticket-row" style="color: #c0392b;">
+                <span>(-) IRRF</span>
+                <span id="resIRRF">R$ 0,00</span>
+            </div>
+            <div class="ticket-total">
+                <span>VALOR LÍQUIDO A RECEBER</span>
+                <span id="resLiquido">R$ 0,00</span>
+            </div>
+        </div>
+        
+        <div class="footer-sign">Sistema Simulador de Folha de Pagamento</div>
+    </div>
+
+    <div class="reference-panel">
+        <h3>Tabela INSS 2025</h3>
+        <table>
+            <tr><th>Salário de Contribuição</th><th>%</th></tr>
+            <tr><td>Até R$ 1.518,00</td><td>7,5%</td></tr>
+            <tr><td>De 1.518,01 até 2.793,88</td><td>9%</td></tr>
+            <tr><td>De 2.793,89 até 4.190,83</td><td>12%</td></tr>
+            <tr><td>De 4.190,84 até 8.157,41</td><td>14%</td></tr>
+        </table>
+
+        <h3>Tabela IRRF 2025</h3>
+        <table>
+            <tr><th>Base de Cálculo</th><th>%</th><th>Dedução</th></tr>
+            <tr><td>Até R$ 2.428,80</td><td>-</td><td>Isento</td></tr>
+            <tr><td>De 2.428,81 a 2.826,65</td><td>7,5</td><td>182,16</td></tr>
+            <tr><td>De 2.826,66 a 3.751,05</td><td>15,0</td><td>394,16</td></tr>
+            <tr><td>De 3.751,06 a 4.664,68</td><td>22,5</td><td>675,49</td></tr>
+            <tr><td>Acima de 4.664,68</td><td>27,5</td><td>908,73</td></tr>
+        </table>
+        <p style="font-size: 0.7em; opacity: 0.7;">* Dados foram baseados na Lei 15.191/2025.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

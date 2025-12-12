@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.main-wrapper {
+    display: flex;
+    gap: 30px;
+    max-width: 1100px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* CARD DA CALCULADORA */
+.calculator-panel {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    flex: 1;
+    min-width: 320px;
+    max-width: 450px;
+}
+
+h2 { font-weight: 600; margin-bottom: 5px; color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+.subtitle { font-size: 0.9em; color: #cfd8dc; margin-bottom: 25px; display: block; }
+label { font-size: 0.9rem; margin-left: 5px; color: #b0bec5; }
+
+.input-group { position: relative; margin-top: 5px; }
+.input-group span { position: absolute; left: 15px; top: 13px; color: #78909c; }
+
+input {
+    width: 100%; padding: 12px 12px 12px 40px;
+    border: 2px solid rgba(255,255,255,0.1); background: rgba(0,0,0,0.2);
+    border-radius: 10px; color: #fff; font-size: 1.1em; outline: none;
+    transition: 0.3s; box-sizing: border-box;
+}
+input:focus { border-color: #4facfe; background: rgba(0,0,0,0.4); }
+
+button {
+    width: 100%; padding: 15px;
+    background: linear-gradient(to right, #00f260, #0575e6);
+    border: none; border-radius: 10px; color: white;
+    font-size: 1.1em; font-weight: bold; margin-top: 25px;
+    cursor: pointer; box-shadow: 0 5px 15px rgba(0, 242, 96, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+button:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 242, 96, 0.6); }
+
+/* TICKET / RESULTADO */
+.ticket {
+    margin-top: 30px; background: #fff; color: #333;
+    padding: 20px; border-radius: 15px; position: relative;
+    display: none; animation: slideUp 0.5s ease-out;
+}
+.ticket::before {
+    content: ''; position: absolute; top: -10px; left: 10px; right: 10px; height: 10px;
+    background: radial-gradient(circle, transparent 5px, #fff 5px) repeat-x; background-size: 15px 10px;
+}
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+.ticket-header { text-align: center; border-bottom: 2px dashed #ccc; padding-bottom: 10px; margin-bottom: 10px; font-weight: bold; color: #555; text-transform: uppercase; font-size: 0.8em; }
+.ticket-row { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95em; }
+.ticket-total { border-top: 2px solid #333; padding-top: 10px; margin-top: 10px; font-weight: bold; font-size: 1.2em; color: #27ae60; display: flex; justify-content: space-between; }
+
+.erro-msg {
+    background: rgba(231, 76, 60, 0.2); color: #ff8a80; padding: 10px;
+    border-radius: 8px; margin-top: 15px; border: 1px solid rgba(231, 76, 60, 0.5);
+    display: none; text-align: center;
+}
+
+/* TABELAS */
+.reference-panel {
+    flex: 1; min-width: 300px; background: rgba(0, 0, 0, 0.3);
+    border-radius: 20px; padding: 25px; font-size: 0.85em;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.reference-panel h3 { border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 5px; margin-top: 0; color: #81d4fa; }
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; color: #e0e0e0; }
+th { text-align: left; color: #b39ddb; padding: 5px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+td { padding: 5px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+.footer-sign { margin-top: 20px; text-align: center; font-size: 0.7em; color: rgba(255,255,255,0.4); }
