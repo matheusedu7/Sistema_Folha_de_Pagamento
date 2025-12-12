@@ -1,5 +1,5 @@
 ﻿
-# 📄 Documentação do Projeto: Simulador de Folha de Pagamento (2025)
+# Simulador de Folha de Pagamento (2025)
 
 ## 📌 Sobre o Projeto
 Este é um sistema web interativo desenvolvido para simular o cálculo de salário líquido com base nas novas regras fiscais de 2025. O projeto implementa a lógica de desconto progressivo do **INSS** e a dedução do **IRRF** (Imposto de Renda), conforme a Lei 15.191/2025.
